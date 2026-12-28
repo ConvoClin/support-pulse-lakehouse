@@ -1,5 +1,3 @@
-# support-pulse-lakehouse
-
 # SupportPulse Lakehouse
 
 An end-to-end, governed ingestion-to-AI pipeline built on **Databricks**, **PySpark**, **Delta Lake**, and **Unity Catalog**. It processes synthetic, non-PHI support ticket batches through a Bronze/Silver/Gold Medallion Architecture—with quarantine logging, regex PII redaction, SQL AI Functions, automated `pytest` data-quality checks, and a Streamlit **Databricks App** (`support-pulse-triage`) wired to full table-to-app lineage.
