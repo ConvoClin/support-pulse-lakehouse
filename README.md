@@ -89,9 +89,9 @@ Upload the notebooks in `notebooks/` to your Databricks Workspace and run them i
 4. Click **Deploy**, select your `support_pulse_app/` folder, and open the generated app URL once status is **Running**.
 
 ### 5. Schedule as a Job
-In **Jobs & Pipelines**, chain the 5 tasks in order:
+In **Jobs & Pipelines**, chain the 4 tasks in order:
 
-`01_seed_tickets` -> `02_bronze_ingest` -> `03_silver_clean` -> `04_gold_ai` -> `05_dq_pytest`
+`01_seed_tickets` -> `02_bronze_ingest` -> `03_silver_clean` -> `04_gold_ai`
 
 ---
 
